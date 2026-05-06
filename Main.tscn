@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dkfceb14xm4pf"]
+
+[ext_resource type="PackedScene" uid="uid://b7kigq5mxe57k" path="res://CENAS/HUD/HUD.tscn" id="1_glv2v"]
+
+[node name="Main" type="Node2D" unique_id=340598025]
+
+[node name="HUD" parent="." unique_id=969336574 instance=ExtResource("1_glv2v")]

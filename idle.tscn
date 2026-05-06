@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://0exmufpws4aj"]
+
+[ext_resource type="Texture2D" uid="uid://bxfw7i8e77acg" path="res://Sprites/IDLE.png" id="1_e3hhy"]
+
+[node name="Idle" type="Sprite2D" unique_id=1860192370]
+scale = Vector2(0.9999999, 0.9999999)
+texture = ExtResource("1_e3hhy")
